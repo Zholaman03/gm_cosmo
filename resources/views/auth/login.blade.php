@@ -1,0 +1,1 @@
+@extends('layouts.app')@section('content')<section class="content"><h1>Вход администратора</h1><form method="post">@csrf<label>Email<input name="email" type="email" required></label><label>Пароль<input name="password" type="password" required></label><button class="btn">Войти</button></form></section>@endsection

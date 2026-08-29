@@ -1,0 +1,2 @@
+#!/usr/bin/env php
+<?php echo "Gmcosmo Laravel application skeleton. Install dependencies to run Artisan.\n";

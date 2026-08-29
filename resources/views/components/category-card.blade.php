@@ -1,0 +1,1 @@
+<a class="category-card" href="{{ route('catalog.category',$category) }}"><img loading="lazy" src="{{ $category->image ? Storage::url($category->image) : '/images/category-placeholder.svg' }}" alt="{{ $category->name }}"><strong>{{ $category->name }}</strong><span>{{ $category->products_count ?? '' }} товаров</span></a>

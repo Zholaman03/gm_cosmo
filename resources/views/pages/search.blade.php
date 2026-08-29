@@ -1,0 +1,1 @@
+@extends('layouts.app')@section('content')<section class="page-head"><h1>Поиск</h1><p>Результаты по запросу: {{ $q }}</p></section><div class="product-grid">@forelse($products as $product)<x-product-card :product="$product"/>@empty<p class="empty">Ничего не найдено.</p>@endforelse</div>{{ $products->links() }}@endsection
