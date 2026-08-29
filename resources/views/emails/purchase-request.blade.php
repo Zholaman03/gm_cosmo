@@ -1,0 +1,1 @@
+<h1>Новая заявка Gmcosmo</h1><p>Товар: {{ $request->product_name }}</p><p>SKU: {{ $request->product_sku }}</p><p>Количество: {{ $request->quantity }}</p><p>Клиент: {{ $request->customer_name }}</p><p>Телефон: {{ $request->customer_phone }}</p><p>Комментарий: {{ $request->comment }}</p><p>Дата: {{ $request->created_at }}</p>

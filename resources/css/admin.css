@@ -1,0 +1,1 @@
+.admin table{width:100%;border-collapse:collapse;background:white}.admin th,.admin td{border-bottom:1px solid var(--border);padding:12px;text-align:left}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stats b{background:white;border:1px solid var(--border);border-radius:18px;padding:18px}

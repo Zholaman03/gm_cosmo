@@ -1,0 +1,1 @@
+@extends('layouts.app')@section('content')<section class="content"><h1>Контакты</h1><p>Оставьте заявку на товар, и консультант Gmcosmo свяжется с вами для подтверждения.</p><p>Email: info@gmcosmo.kz</p></section>@endsection

@@ -1,0 +1,1 @@
+@extends('layouts.app')@section('content')<section class="content"><h1>О Gmcosmo</h1><p>Gmcosmo — онлайн-каталог косметики с внимательным подбором средств для ежедневного ухода, красоты и профессиональной рутины.</p></section>@endsection
